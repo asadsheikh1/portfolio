@@ -6,6 +6,10 @@ I build AI systems that are safe to put in production: agents that propose, rule
 
 AI Engineer · LLM Systems, AI Agents, RAG & Evaluation · Production tool-calling agents, RAG, and evaluation in Python · Karachi, Pakistan (UTC+5, full EMEA overlap) · Open to remote & relocation
 
+## Portfolio PDF
+The full designed portfolio (8 pages, architecture diagrams included) is available here:
+- [View / download the PDF on Notion](https://app.notion.com/p/432da684f9ad814dbe46c72eb737585e)
+
 ## Contact
 - Email: asadtsheikh@gmail.com
 - Phone: +92 327 7712233
@@ -62,5 +66,3 @@ Degree and transcript attested by MOFA, Saudi Culture, and Saudi Embassy.
 ---
 
 Open to remote roles, relocation and contract work on LLM systems, agents, RAG and evaluation.
-
-The full designed PDF portfolio is available on LinkedIn (Featured) and can be added to this repository as `Asad_Tariq_Sheikh_Portfolio_AI_Engineer.pdf`.
